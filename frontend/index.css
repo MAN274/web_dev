@@ -2,3 +2,16 @@ h1{
     color:red;
     
 }
+
+#card{
+    border-style:solid;
+    border-color:black;
+    text-align:center;
+    width:350px;
+    border-radius:40px;
+    overflow: hidden;
+}
+img{
+    width:350px;
+align-items: center;
+}
